@@ -261,6 +261,7 @@
 | [0112-path-sum](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -273,6 +274,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -292,8 +294,13 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0112-path-sum) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
