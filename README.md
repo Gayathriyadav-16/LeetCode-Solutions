@@ -137,6 +137,7 @@
 | [0041-first-missing-positive](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
+| [0146-lru-cache](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0229-majority-element-ii](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0290-word-pattern](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0496-next-greater-element-i](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
@@ -207,6 +208,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0303-range-sum-query-immutable](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
 ## Stack
 |  |
@@ -235,6 +237,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0146-lru-cache](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0203-remove-linked-list-elements](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
@@ -314,4 +317,8 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0797-all-paths-from-source-to-target) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
