@@ -30,6 +30,7 @@
 | [0443-string-compression](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3941-password-strength](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/3941-password-strength) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
@@ -90,6 +91,7 @@
 | [1748-sum-of-unique-elements](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1929-concatenation-of-array](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2401-longest-nice-subarray](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/2401-longest-nice-subarray) |
 | [2574-left-and-right-sum-differences](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/3427-sum-of-variable-length-subarrays) |
@@ -107,6 +109,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0443-string-compression) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
