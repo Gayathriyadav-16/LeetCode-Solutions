@@ -9,6 +9,7 @@
 | [0067-add-binary](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [1323-maximum-69-number](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/1323-maximum-69-number) |
@@ -327,4 +328,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0146-lru-cache) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Gayathriyadav-16/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
